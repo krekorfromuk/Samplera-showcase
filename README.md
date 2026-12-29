@@ -7,11 +7,19 @@
 
 Samplera helps a team answer three questions at the start of the day. What needs attention? Who owns it? When is it due?
 
-**Product tour · Alpha** &nbsp; [Overview](#overview) · [Projects](#projects) · [Tasks](#tasks) · [Calendar](#calendar) · [Roadmap](#roadmap)
+**Product tour · v0.6.0-alpha** &nbsp; [Sign in](#sign-in) · [Overview](#overview) · [Projects](#projects) · [Tasks](#tasks) · [Calendar](#calendar) · [Mobile](#mobile) · [Roadmap](#roadmap)
 
 This is a view-only gallery. All screenshots come from an isolated workspace with fictional records. The application, its database and its source code are private.
 
+## Sign in
+
+The background moves behind the sign-in form. The pause button remembers your preference, and the page respects reduced motion settings. This still shows the English form with the Hungarian roadmap shortcut.
+
+![Sign-in panel over blue and violet waves with a pause control in the lower right](login.png)
+
 ## Overview
+
+It’s December 30 in our example workspace. One task is due today. Follow **Review launch checklist** from the dashboard to the project, the task list and the calendar.
 
 The dashboard separates open work from items due today and overdue items. Select a count to open the corresponding task list. The completion ring summarizes the signed-in user's tasks.
 
@@ -19,11 +27,11 @@ The dashboard separates open work from items due today and overdue items. Select
 
 ## Projects
 
-Follow **Northstar rollout**, a fictional project identified by **PM-42**, through the next two screens. The projects table shows its planning status and one open task. The team can add an owner and a deadline when those decisions are made.
+The review belongs to **Northstar rollout** (**PM-42**). Its card shows one task and none completed. The project is still in planning, so the owner and project deadline are open. Individual tasks can already have deadlines.
 
-![Northstar rollout in the searchable project list](projects.png)
+![Northstar rollout card showing zero of one tasks completed](projects.png)
 
-A project number connects work across views. Someone looking up PM-42 can find the project without remembering its full title. Where production records are linked, the current project progress calculation can include those records too.
+Choose **My tasks** on a card to see your work for that project. Switch to **Table** to compare projects by owner, status or deadline. Samplera remembers the layout you chose. Progress is the share of project tasks completed.
 
 ## Tasks
 
@@ -41,17 +49,30 @@ A task can be created directly against a project. No manufacturing record is req
 
 ## Calendar
 
-Move between months, jump back to today or export a spreadsheet. The example below shows December 2026. The review above is scheduled for January 2030, so it falls outside this month.
+Selecting December 30 reveals the review, its project number and its owner below the grid. **New task** starts a task with the selected date already filled in.
 
-![Monthly calendar with today highlighted and an Excel export control](calendar.png)
+![December 30 selected with Review launch checklist in the daily agenda](calendar.png)
 
-## Working across devices
+## Mobile
 
-The interface includes Hungarian and English language options, light and dark themes, and compact lists for smaller screens. Team members can search for colleagues in the Team view. Access to actions depends on the signed-in user's permissions.
+The same project filter stays visible above the compact task card. Its identifier, owner, due date, priority and status fit on one screen.
+
+<img src="./mobile.png" width="300" alt="Mobile task card filtered to Northstar rollout">
 
 ## Roadmap
 
-The next milestone is a dedicated project page combining the owner, deadlines, task list, board and filtered calendar. Project-specific access rules and a consistent task-based progress measure are planned alongside it.
+**Next up · v0.7.0-alpha** — A dashboard with rearrangeable panels for today’s tasks, project progress, weekly trends and recent activity. Navigation work will focus on keyboard access, loading feedback and consistent light and dark themes.
+
+These are proposed milestones. Scope may change as the team tests each workflow.
+
+| Milestone | Planned work |
+| --- | --- |
+| v0.8.0 | Dedicated project pages, project access rules and a side panel for editing tasks |
+| v0.9.0 | Board, timeline and calendar improvements, including recurring tasks |
+| v0.10.0 | Global search, saved views, notifications and personal preferences |
+| v0.11.0 | Mobile workflows and an installable web app |
+| v0.12.0 | Two-factor authentication, automated backups, recovery drills and load testing |
+| v1.0.0 | Stable release after access, recovery and user acceptance checks |
 
 ## About
 
