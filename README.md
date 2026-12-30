@@ -7,19 +7,19 @@
 
 KreVelor brings projects, tasks and deadlines into one workspace. Start with what needs attention today, then open a project to see who owns the next step.
 
-**Product tour · v0.9.6-alpha** · [Sign in](#sign-in) · [Overview](#overview) · [Projects](#projects) · [Tasks](#tasks) · [Calendar](#calendar) · [Mobile](#mobile) · [Roadmap](#roadmap)
+**Current release · v0.9.6-alpha** &nbsp; / &nbsp; **Next · v0.9.7-alpha** &nbsp; / &nbsp; [Full development roadmap](ROADMAP.md)
+
+The latest update brings a bolder wordmark and a single animated K during startup. The next milestone will run the existing release checks automatically on GitHub.
+
+[Overview](#overview) · [Project workspace](#projects) · [Task planning](#tasks) · [Calendar](#calendar) · [Mobile](#mobile) · [Sign in](#sign-in) · [Roadmap](#roadmap)
 
 This view-only gallery uses fictional project records. The sign-in screen shows the public entry point. The authenticated views come from an isolated test database. Source code and live workspace data remain private.
-
-## Sign in
-
-Choose English or Hungarian before signing in. The animated background can be paused and respects reduced motion preferences.
-
-![KreVelor sign-in with a language switch and motion control](login.png)
 
 ## Overview
 
 The dashboard separates open work, tasks due today and overdue items. In this example, **Pilot review** is due today. The weekly chart shows how deadlines are distributed.
+
+Reorder or hide dashboard panels to bring project progress and recent activity closer to the top. The activity and weekly analysis panels can switch between recorded events and sample data.
 
 ![Personal task counts and weekly deadlines](overview.png)
 
@@ -27,11 +27,15 @@ The dashboard separates open work, tasks due today and overdue items. In this ex
 
 Find **Pilot revision** (PM-42) in the table. Compare its progress and hours with the other projects or switch to cards.
 
+Open a project to see its tasks as a list, a board or a calendar. A direct link returns a teammate to that project if they have access. New tasks created there inherit the project.
+
 ![Project portfolio with filters, progress and planned hours](projects.png)
 
 ## Tasks
 
 The Completed filter shows **Second milestone** for PM-42. Labels and checklist progress stay visible in the table. Switch to Kanban to organize work by status or Gantt to inspect timing.
+
+Use the side panel to assign an owner, set a deadline and add checklist items. If two people edit the same revision, the second editor can review the latest values without losing their local changes.
 
 ![Completed task with labels and a checklist](tasks.png)
 
@@ -45,16 +49,31 @@ See recurring milestones across the end of December and the start of January. Ch
 
 The overview stacks panels on narrow screens. The dark theme keeps the same task counts and priorities visible.
 
-![Mobile overview in dark mode](mobile.png)
+<p align="center"><img src="mobile.png" width="320" alt="Mobile overview in dark mode with personal task counts"></p>
+
+## Sign in
+
+Choose English or Hungarian before signing in. The animated background can be paused and respects reduced motion preferences.
+
+![KreVelor sign-in with a language switch and motion control](login.png)
+
+### Startup
+
+<p align="center"><img src="loading.png" width="480" alt="White K and mint dot on a midnight blue background"></p>
+
+The still above shows the loading screen. In the app, the diagonal stroke moves toward the mint dot. With reduced motion enabled, the mark stays still. A failed connection brings up a retry button.
 
 ## Roadmap
 
-| Milestone | Planned work |
+| Stage | What changes for the team |
 | --- | --- |
-| v0.9.7 | GitHub Actions checks for reproducible builds, access rules and browser workflows using isolated test data |
-| v0.9.8–0.9.9 | Accessibility checks and release rehearsal |
-| v0.10 | Global search, saved views and notifications |
-| v1.0 | Stable release after recovery and user acceptance checks |
+| Available · v0.9.6-alpha | The project list, task table, Kanban cards and monthly calendar use the shared KreVelor UI components. |
+| Next · v0.9.7 | Automatic checks will flag broken builds, access rules and browser workflows before release. |
+| Planned · v0.9.8–0.9.9 | Improve keyboard and mobile use, measure responsiveness and rehearse upgrades and recovery. |
+| Proposed · v0.10–0.12 | Search across projects, save views, manage notifications, install the app and improve account and backup controls. |
+| Stable · v1.0 | Release after access, recovery, performance and user acceptance checks pass. |
+
+[See the release checklist, open work and longer-term ideas →](ROADMAP.md)
 
 ## About
 
