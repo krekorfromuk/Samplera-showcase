@@ -1,6 +1,6 @@
 # KreVelor development roadmap
 
-[Back to the product tour](README.md) · **Current release** v0.9.7-alpha · **Next milestone** v0.9.8-alpha
+[Back to the product tour](README.md) · **Current release** v0.9.8-alpha · **Next milestone** v0.9.9-alpha
 
 KreVelor should help a team answer three questions quickly. What needs attention today? Who owns it? What is blocking progress?
 
@@ -15,6 +15,23 @@ Checked items are available in the alpha. Open items describe planned work. Vers
 - [x] **Interface** — English and Hungarian, light and dark themes, responsive layouts and shared Vue 3 components.
 - [x] **Latest visual update** — Revised wordmark and one loading animation for startup and account changes, with a static reduced-motion option.
 
+## Shipped · v0.9.8
+
+- [x] Render the timeline once per view change.
+- [x] Navigate project dates by arrow keys, Home and End. Retain focus after changing months.
+- [x] Verify that the saved title and deadline survive editing and reloading in a 320 px browser viewport.
+
+### Project view benchmark
+
+In headless Edge 159 on Windows, the same 500 tasks were displayed at both widths. Each figure is the median of ten switches after one warm-up cycle. The test measures from click through layout, excluding paint and the initial data request.
+
+| Timeline | Before | After |
+| --- | --- | --- |
+| 1440 × 900 | 145.9 ms | 114.2 ms |
+| 320 × 900 | 147.0 ms | 116.6 ms |
+
+The slowest measured switch across list, board, calendar and timeline was 143 ms after the change. The initial local project request took 270 ms before and 336 ms after in two individual observations. More samples are needed to assess that request. Physical phone and screen reader checks remain open.
+
 ## Shipped · v0.9.7
 
 - [x] Run read-only GitHub Actions checks on pushes and pull requests targeting the main branch.
@@ -26,13 +43,12 @@ Checked items are available in the alpha. Open items describe planned work. Vers
 
 The checks use temporary data and cannot deploy the application.
 
-## Next milestone · v0.9.8
+## Next milestone · v0.9.9
 
-The priority is to complete the core workflow reliably. Measure list, board and calendar transitions using the same 500 tasks. Separate network time from rendering. Create, assign, edit and reopen a task using only the keyboard, then repeat at 320 pixels wide. Record the device, dataset and results before deciding what to optimize.
+Rehearse an upgrade and rollback on isolated data. Compare project records, documents, attachments and permissions before and after the restore.
 
 | Milestone | Work remaining | How to verify it |
 | --- | --- | --- |
-| v0.9.8 · Accessibility and performance | Review keyboard navigation, focus, contrast and narrow layouts. Measure large project views. | Complete a project and task workflow by keyboard, repeat on a phone, and record timings against a repeatable dataset. |
 | v0.9.9 · Release rehearsal | Test upgrades, data migrations, rollback and recovery in an isolated environment. | Restore a previous release and verify that project records, attachments and permissions still match. |
 
 The initial performance targets are a usable first screen in under 1.5 seconds, view changes in under 200 ms and search in under 300 ms. These are targets to measure under documented conditions. The accessibility target is WCAG 2.2 AA.
