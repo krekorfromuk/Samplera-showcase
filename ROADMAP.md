@@ -1,10 +1,10 @@
 # KreVelor development roadmap
 
-[Back to the product tour](README.md) · **Current release** v0.10.7-alpha · **Next milestone** v0.11.0-alpha
+[Back to the product tour](README.md) · **Current release** v0.11.0-alpha · **Next milestone** v0.12.0-alpha
 
 KreVelor should help a team answer three questions quickly. What needs attention today? Who owns it? What is blocking progress?
 
-Checked items are available in the alpha. Open items describe planned work. Versions after v0.10.7 are provisional. No release dates have been set.
+Checked items are available in the alpha. Open items describe planned work. Versions after v0.11.0 are provisional. No release dates have been set.
 
 ## Available today
 
@@ -14,6 +14,12 @@ Checked items are available in the alpha. Open items describe planned work. Vers
 - [x] **Scheduling** — Monthly calendar, dependency checks and recurring tasks with a defined end.
 - [x] **Interface** — English and Hungarian, light and dark themes, responsive layouts and shared Vue 3 components.
 - [x] **Latest visual update** — Revised wordmark and one loading animation for startup and account changes, with a static reduced-motion option.
+
+## Shipped · v0.11.0
+
+- [x] Add an install menu, app icons and shortcuts to projects, tasks and the calendar on supported platforms.
+- [x] Test sign-in, My Day and sign-out using touch emulation at 320, 390 and 430 pixels.
+- [x] Provide a retry screen when launching offline without caching workspace data in the service worker.
 
 ## Shipped together · v0.10.0–v0.10.7
 
@@ -63,9 +69,9 @@ The slowest measured switch across list, board, calendar and timeline was 143 ms
 
 The checks use temporary data and cannot deploy the application.
 
-## Next milestone · v0.11.0
+## Next milestone · v0.12.0
 
-Test installation, touch navigation and the full sign-in to sign-out workflow on small screens. Keep authenticated responses out of shared caches.
+Start with active sessions. Each user should be able to review their signed-in devices and revoke a session. Verify the result in a second browser.
 
 ### Quality targets
 
@@ -79,9 +85,9 @@ The initial performance targets are a usable first screen in under 1.5 seconds, 
 - [ ] Extend batch actions to deadlines and status changes with dependency checks.
 - [ ] Add deadline reminders, personal notification preferences and a longer inbox history.
 
-### v0.11 · Mobile workflows
+### Mobile follow-ups
 
-- [ ] Make the web app installable and improve navigation and touch controls on phones and tablets.
+- [ ] Verify installation and standalone launch on physical iOS and Android devices. Review tablet navigation.
 - [ ] Explore offline reading and local drafts. Show conflicts before syncing changes and clear cached workspace data on sign-out.
 
 ### v0.12 · Accounts and recovery
