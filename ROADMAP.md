@@ -1,6 +1,6 @@
 # KreVelor development roadmap
 
-[Back to the product tour](README.md) · **Current release** v0.9.8-alpha · **Next milestone** v0.9.9-alpha
+[Back to the product tour](README.md) · **Current release** v0.9.9-alpha · **Next milestone** v0.10.0-alpha
 
 KreVelor should help a team answer three questions quickly. What needs attention today? Who owns it? What is blocking progress?
 
@@ -14,6 +14,15 @@ Checked items are available in the alpha. Open items describe planned work. Vers
 - [x] **Scheduling** — Monthly calendar, dependency checks and recurring tasks with a defined end.
 - [x] **Interface** — English and Hungarian, light and dark themes, responsive layouts and shared Vue 3 components.
 - [x] **Latest visual update** — Revised wordmark and one loading animation for startup and account changes, with a static reduced-motion option.
+
+## Shipped · v0.9.9
+
+- [x] Stop an upgrade if the stored schema version is malformed or newer than the application supports.
+- [x] Force a migration failure, verify rollback and retry the upgrade on an isolated copy.
+- [x] Restore a PostgreSQL snapshot and compare all application table contents and 12 synthetic file versions.
+- [x] Detect a missing file and a same-size content change. Verify project access and document downloads with separate test accounts.
+
+The rehearsal uses a temporary test environment. Production backup scheduling, off-site storage and timed disaster recovery remain separate work.
 
 ## Shipped · v0.9.8
 
@@ -43,13 +52,11 @@ The slowest measured switch across list, board, calendar and timeline was 143 ms
 
 The checks use temporary data and cannot deploy the application.
 
-## Next milestone · v0.9.9
+## Next milestone · v0.10.0
 
-Rehearse an upgrade and rollback on isolated data. Compare project records, documents, attachments and permissions before and after the restore.
+Start with quick search across projects and tasks using Ctrl+K or ⌘K. A user should only see permitted items, including in previews and result counts. Check keyboard navigation, narrow screens and slow responses before adding saved filters.
 
-| Milestone | Work remaining | How to verify it |
-| --- | --- | --- |
-| v0.9.9 · Release rehearsal | Test upgrades, data migrations, rollback and recovery in an isolated environment. | Restore a previous release and verify that project records, attachments and permissions still match. |
+### Quality targets
 
 The initial performance targets are a usable first screen in under 1.5 seconds, view changes in under 200 ms and search in under 300 ms. These are targets to measure under documented conditions. The accessibility target is WCAG 2.2 AA.
 

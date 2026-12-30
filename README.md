@@ -7,9 +7,9 @@
 
 KreVelor brings projects, tasks and deadlines into one workspace. Start with what needs attention today, then open a project to see who owns the next step.
 
-**Current release · v0.9.8-alpha** &nbsp; / &nbsp; **Next · v0.9.9-alpha** &nbsp; / &nbsp; [Full development roadmap](ROADMAP.md)
+**Current release · v0.9.9-alpha** &nbsp; / &nbsp; **Next · v0.10.0-alpha** &nbsp; / &nbsp; [Full development roadmap](ROADMAP.md)
 
-Use the arrow keys to navigate a project calendar, press Enter to select a date and Tab to reach the new task button. The editor places focus in the title field. Project timelines now render in a single pass.
+The latest release adds an automated recovery rehearsal. Each run uses fictional data to check that projects, documents and access rules survive a restore. Next up are quick search and saved views.
 
 [Overview](#overview) · [Project workspace](#projects) · [Task planning](#tasks) · [Calendar](#calendar) · [Mobile](#mobile) · [Sign in](#sign-in) · [Roadmap](#roadmap)
 
@@ -69,9 +69,9 @@ The still above shows the loading screen. In the app, the diagonal stroke moves 
 
 | Stage | What changes for the team |
 | --- | --- |
-| Available · v0.9.8-alpha | Faster project timelines, keyboard calendar navigation and a 320 px task editing check. |
-| Next · v0.9.9 | Rehearse upgrades, rollback and recovery with attachments and permissions intact. |
-| Proposed · v0.10–0.12 | Search across projects, save views, manage notifications, install the app and improve account and backup controls. |
+| Available · v0.9.9-alpha | Release checks now include a failed upgrade, recovery and permission checks. |
+| Next · v0.10.0 | Find accessible projects and tasks from one shortcut and save common filters. |
+| Proposed · v0.11–0.12 | Installable mobile workflows, stronger account controls and automated production backups. |
 | Stable · v1.0 | Release after access, recovery, performance and user acceptance checks pass. |
 
 [See the release checklist, open work and longer-term ideas →](ROADMAP.md)
