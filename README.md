@@ -7,15 +7,23 @@
 
 KreVelor brings projects, tasks and deadlines into one workspace. Start with what needs attention today, then open a project to see who owns the next step.
 
-**Current release · v0.9.9-alpha** &nbsp; / &nbsp; **Next · v0.10.0-alpha** &nbsp; / &nbsp; [Full development roadmap](ROADMAP.md)
+**Current release · v0.10.7-alpha** &nbsp; / &nbsp; **Next · v0.11.0-alpha** &nbsp; / &nbsp; [Full development roadmap](ROADMAP.md)
 
-The latest release adds an automated recovery rehearsal. Each run uses fictional data to check that projects, documents and access rules survive a restore. Next up are quick search and saved views.
+Press **Ctrl+K** or **⌘K** in the app to find a task, add it to My Day and start a focus session. The latest alpha also brings task discussions, mentions and a shared workflow for assigning work.
 
-[Overview](#overview) · [Project workspace](#projects) · [Task planning](#tasks) · [Calendar](#calendar) · [Mobile](#mobile) · [Sign in](#sign-in) · [Roadmap](#roadmap)
+[My Day](#my-day) · [Overview](#overview) · [Project workspace](#projects) · [Task planning](#tasks) · [Calendar](#calendar) · [Mobile](#mobile) · [Sign in](#sign-in) · [Roadmap](#roadmap)
 
 This view-only gallery uses fictional project records. The sign-in screen shows the public entry point. The authenticated views come from an isolated test database. Source code and live workspace data remain private.
 
-Screenshots show the v0.9.6-alpha interface. The latest release focuses on reliability and keeps the same layout.
+## My Day
+
+![Three fictional launch tasks with planned start times, favorites, focus controls and comments](my-day.png)
+
+Search for a label such as **Launch**, then choose the tasks you want to tackle today. Set a start time for each one. Focus opens a single task with a 25-minute timer and a private note. The progress counter updates when you reopen the list after completing work.
+
+The creator and current assignee can discuss the task. An @mention sends a notification to the other participant. The bell also collects new assignments. Saved views and templates stay in the current browser profile. Drafts and focus notes last for the current tab session.
+
+This My Day screenshot shows v0.10.7-alpha. The remaining gallery shows v0.9.6-alpha.
 
 ## Overview
 
@@ -69,9 +77,9 @@ The still above shows the loading screen. In the app, the diagonal stroke moves 
 
 | Stage | What changes for the team |
 | --- | --- |
-| Available · v0.9.9-alpha | Release checks now include a failed upgrade, recovery and permission checks. |
-| Next · v0.10.0 | Find accessible projects and tasks from one shortcut and save common filters. |
-| Proposed · v0.11–0.12 | Installable mobile workflows, stronger account controls and automated production backups. |
+| Available · v0.10.7-alpha | Search, saved views, My Day, templates, bulk priority changes and task conversations. |
+| Next · v0.11.0 | Improve touch navigation and make the app installable. |
+| Proposed · v0.12 | Stronger account controls and automated production backups. |
 | Stable · v1.0 | Release after access, recovery, performance and user acceptance checks pass. |
 
 [See the release checklist, open work and longer-term ideas →](ROADMAP.md)

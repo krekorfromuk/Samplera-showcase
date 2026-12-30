@@ -1,10 +1,10 @@
 # KreVelor development roadmap
 
-[Back to the product tour](README.md) · **Current release** v0.9.9-alpha · **Next milestone** v0.10.0-alpha
+[Back to the product tour](README.md) · **Current release** v0.10.7-alpha · **Next milestone** v0.11.0-alpha
 
 KreVelor should help a team answer three questions quickly. What needs attention today? Who owns it? What is blocking progress?
 
-Checked items are available in the alpha. Open items describe planned work. Versions after v0.9.9 are provisional. No release dates have been set.
+Checked items are available in the alpha. Open items describe planned work. Versions after v0.10.7 are provisional. No release dates have been set.
 
 ## Available today
 
@@ -14,6 +14,17 @@ Checked items are available in the alpha. Open items describe planned work. Vers
 - [x] **Scheduling** — Monthly calendar, dependency checks and recurring tasks with a defined end.
 - [x] **Interface** — English and Hungarian, light and dark themes, responsive layouts and shared Vue 3 components.
 - [x] **Latest visual update** — Revised wordmark and one loading animation for startup and account changes, with a static reduced-motion option.
+
+## Shipped together · v0.10.0–v0.10.7
+
+- [x] **0.10.0** Search permitted projects, tasks and teammates from the keyboard or the top bar.
+- [x] **0.10.1** Save filters in the current browser and star frequent results.
+- [x] **0.10.2** Filter unread notifications and mark them as read.
+- [x] **0.10.3** Restore drafts within a tab session and undo template application.
+- [x] **0.10.4** Reuse project and task templates with relative due dates.
+- [x] **0.10.5** Change priority for up to 50 personal tasks together and undo the last batch before closing search.
+- [x] **0.10.6** Plan start times, track daily progress and focus on one task.
+- [x] **0.10.7** Discuss tasks with the creator or current assignee and notify them with an @mention.
 
 ## Shipped · v0.9.9
 
@@ -52,9 +63,9 @@ The slowest measured switch across list, board, calendar and timeline was 143 ms
 
 The checks use temporary data and cannot deploy the application.
 
-## Next milestone · v0.10.0
+## Next milestone · v0.11.0
 
-Start with quick search across projects and tasks using Ctrl+K or ⌘K. A user should only see permitted items, including in previews and result counts. Check keyboard navigation, narrow screens and slow responses before adding saved filters.
+Test installation, touch navigation and the full sign-in to sign-out workflow on small screens. Keep authenticated responses out of shared caches.
 
 ### Quality targets
 
@@ -62,11 +73,11 @@ The initial performance targets are a usable first screen in under 1.5 seconds, 
 
 ## Proposed feature releases
 
-### v0.10 · Daily work
+### Daily work · Follow-ups
 
-- [ ] Find projects, tasks and teammates from one keyboard shortcut, with results filtered by access rights.
-- [ ] Save recurring filters such as “My overdue tasks” and reopen them from the sidebar.
-- [ ] Bring assignments, mentions and approaching deadlines into one inbox with personal notification preferences.
+- [ ] Sync saved views between devices and add direct task links.
+- [ ] Extend batch actions to deadlines and status changes with dependency checks.
+- [ ] Add deadline reminders, personal notification preferences and a longer inbox history.
 
 ### v0.11 · Mobile workflows
 
