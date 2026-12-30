@@ -1,81 +1,63 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./samplera-dark.svg">
-  <img alt="Samplera" src="./samplera.svg" width="270">
+  <source media="(prefers-color-scheme: dark)" srcset="./krevelor-dark.svg">
+  <img alt="KreVelor" src="./krevelor.svg" width="270">
 </picture>
 
-# Samplera · Project management
+# KreVelor · Project management
 
-Samplera helps a team answer three questions at the start of the day. What needs attention? Who owns it? When is it due?
+KreVelor brings projects, tasks and deadlines into one workspace. Start with what needs attention today, then open a project to see who owns the next step.
 
-**Product tour · v0.6.0-alpha** &nbsp; [Sign in](#sign-in) · [Overview](#overview) · [Projects](#projects) · [Tasks](#tasks) · [Calendar](#calendar) · [Mobile](#mobile) · [Roadmap](#roadmap)
+**Product tour · v0.9.6-alpha** · [Sign in](#sign-in) · [Overview](#overview) · [Projects](#projects) · [Tasks](#tasks) · [Calendar](#calendar) · [Mobile](#mobile) · [Roadmap](#roadmap)
 
-This is a view-only gallery. All screenshots come from an isolated workspace with fictional records. The application, its database and its source code are private.
+This view-only gallery uses fictional project records. The sign-in screen shows the public entry point. The authenticated views come from an isolated test database. Source code and live workspace data remain private.
 
 ## Sign in
 
-The background moves behind the sign-in form. The pause button remembers your preference, and the page respects reduced motion settings. This still shows the English form with the Hungarian roadmap shortcut.
+Choose English or Hungarian before signing in. The animated background can be paused and respects reduced motion preferences.
 
-![Sign-in panel over blue and violet waves with a pause control in the lower right](login.png)
+![KreVelor sign-in with a language switch and motion control](login.png)
 
 ## Overview
 
-It’s December 30 in our example workspace. One task is due today. Follow **Review launch checklist** from the dashboard to the project, the task list and the calendar.
+The dashboard separates open work, tasks due today and overdue items. In this example, **Pilot review** is due today. The weekly chart shows how deadlines are distributed.
 
-The dashboard separates open work from items due today and overdue items. Select a count to open the corresponding task list. The completion ring summarizes the signed-in user's tasks.
-
-![Overview with a pending launch review and personal progress indicator](overview.png)
+![Personal task counts and weekly deadlines](overview.png)
 
 ## Projects
 
-The review belongs to **Northstar rollout** (**PM-42**). Its card shows one task and none completed. The project is still in planning, so the owner and project deadline are open. Individual tasks can already have deadlines.
+Find **Pilot revision** (PM-42) in the table. Compare its progress and hours with the other projects or switch to cards.
 
-![Northstar rollout card showing zero of one tasks completed](projects.png)
-
-Choose **My tasks** on a card to see your work for that project. Switch to **Table** to compare projects by owner, status or deadline. Samplera remembers the layout you chose. Progress is the share of project tasks completed.
+![Project portfolio with filters, progress and planned hours](projects.png)
 
 ## Tasks
 
-The task **Review launch checklist** belongs to PM-42. The row captures the owner, due date, priority and status. History provides a way to review changes.
+The Completed filter shows **Second milestone** for PM-42. Labels and checklist progress stay visible in the table. Switch to Kanban to organize work by status or Gantt to inspect timing.
 
-![Task table showing the relationship between the launch review and PM-42](tasks.png)
-
-| View | When to use it |
-| --- | --- |
-| Table | Compare priorities and deadlines across assignments. |
-| Kanban | Group tasks by status and move work through the process. |
-| Gantt | Review scheduled work and dependencies along a timeline. |
-
-A task can be created directly against a project. No manufacturing record is required.
+![Completed task with labels and a checklist](tasks.png)
 
 ## Calendar
 
-Selecting December 30 reveals the review, its project number and its owner below the grid. **New task** starts a task with the selected date already filled in.
+See recurring milestones across the end of December and the start of January. Choose a day to inspect its tasks.
 
-![December 30 selected with Review launch checklist in the daily agenda](calendar.png)
+![Monthly calendar showing recurring milestones](calendar.png)
 
 ## Mobile
 
-The same project filter stays visible above the compact task card. Its identifier, owner, due date, priority and status fit on one screen.
+The overview stacks panels on narrow screens. The dark theme keeps the same task counts and priorities visible.
 
-<img src="./mobile.png" width="300" alt="Mobile task card filtered to Northstar rollout">
+![Mobile overview in dark mode](mobile.png)
 
 ## Roadmap
 
-**Next up · v0.7.0-alpha** — A dashboard with rearrangeable panels for today’s tasks, project progress, weekly trends and recent activity. Navigation work will focus on keyboard access, loading feedback and consistent light and dark themes.
-
-These are proposed milestones. Scope may change as the team tests each workflow.
-
 | Milestone | Planned work |
 | --- | --- |
-| v0.8.0 | Dedicated project pages, project access rules and a side panel for editing tasks |
-| v0.9.0 | Board, timeline and calendar improvements, including recurring tasks |
-| v0.10.0 | Global search, saved views, notifications and personal preferences |
-| v0.11.0 | Mobile workflows and an installable web app |
-| v0.12.0 | Two-factor authentication, automated backups, recovery drills and load testing |
-| v1.0.0 | Stable release after access, recovery and user acceptance checks |
+| v0.9.7 | GitHub Actions checks for reproducible builds, access rules and browser workflows using isolated test data |
+| v0.9.8–0.9.9 | Accessibility checks and release rehearsal |
+| v0.10 | Global search, saved views and notifications |
+| v1.0 | Stable release after recovery and user acceptance checks |
 
 ## About
 
 Built by [Krisztián Gregor](https://krekor.hu/) · [GitHub profile](https://github.com/krekorfromuk)
 
-Samplera uses JavaScript, PHP and PostgreSQL. Browser tests exercise project creation, task assignment, filtering and mobile layouts against an isolated database. This gallery is a snapshot of the alpha product and contains no live sign-in or editable workspace.
+KreVelor uses Vue 3, TypeScript, JavaScript, PHP and PostgreSQL.
