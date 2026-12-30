@@ -7,11 +7,11 @@
 
 KreVelor brings projects, tasks and deadlines into one workspace. Start with what needs attention today, then open a project to see who owns the next step.
 
-**Current release · v0.11.0-alpha** &nbsp; / &nbsp; **Next · v0.12.0-alpha** &nbsp; / &nbsp; [Full development roadmap](ROADMAP.md)
+**Current release · v0.12.0-alpha** &nbsp; / &nbsp; **Next · v0.13.0-alpha** &nbsp; / &nbsp; [Full development roadmap](ROADMAP.md)
 
 Press **Ctrl+K** or **⌘K** in the app to find a task, add it to My Day and start a focus session. On supported devices you can install KreVelor from the account menu and open it in a standalone window.
 
-[My Day](#my-day) · [Overview](#overview) · [Project workspace](#projects) · [Task planning](#tasks) · [Calendar](#calendar) · [Mobile](#mobile) · [Sign in](#sign-in) · [Roadmap](#roadmap)
+[My Day](#my-day) · [Overview](#overview) · [Project workspace](#projects) · [Task planning](#tasks) · [Calendar](#calendar) · [Account protection](#account-protection) · [Mobile](#mobile) · [Sign in](#sign-in) · [Roadmap](#roadmap)
 
 This view-only gallery uses fictional project records. The sign-in screen shows the public entry point. The authenticated views come from an isolated test database. Source code and live workspace data remain private.
 
@@ -55,9 +55,15 @@ See recurring milestones across the end of December and the start of January. Ch
 
 ![Monthly calendar showing recurring milestones](calendar.png)
 
+## Account protection
+
+Open **Profile and appearance → Signed-in devices** to review browser sessions, their start times, recent activity and expiration. Background requests count as activity. You can sign out one other session or all other sessions without leaving your current browser.
+
+Changing your password ends other sessions. If you forget it, an administrator can issue a temporary password that expires in 30 minutes. This ends existing sessions and requires you to set a new password before returning to the workspace.
+
 ## Mobile
 
-In **v0.11.0-alpha**, open the account menu and choose **Install app**. When the browser does not offer a direct installation prompt, KreVelor shows manual steps. On iPhone and iPad, use Safari’s Share menu and choose Add to Home Screen.
+To install KreVelor, open the account menu and choose **Install app**. When the browser does not offer a direct installation prompt, KreVelor shows manual steps. On iPhone and iPad, use Safari’s Share menu and choose Add to Home Screen.
 
 An internet connection is required for workspace data. After an online visit, opening the app without a connection shows a retry screen. Signing out clears drafts, timers and focus notes for the current account in that tab. Saved views and templates remain in the browser.
 
@@ -81,9 +87,9 @@ The still above shows the loading screen. In the app, the diagonal stroke moves 
 
 | Stage | What changes for the team |
 | --- | --- |
-| Available · v0.11.0-alpha | Installation, larger touch controls and a retry screen for offline launches. |
-| Next · v0.12.0 | Review and revoke active sessions. |
-| Proposed · v0.12 | Stronger account controls and automated production backups. |
+| Available · v0.12.0-alpha | Review and revoke sessions, change passwords and recover access with administrator assistance. |
+| Next · v0.13.0 | Compare design directions for KreVelor Design System 2.0. |
+| Proposed | Multi-factor authentication and automated production backups. |
 | Stable · v1.0 | Release after access, recovery, performance and user acceptance checks pass. |
 
 [See the release checklist, open work and longer-term ideas →](ROADMAP.md)

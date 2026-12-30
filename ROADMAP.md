@@ -1,10 +1,10 @@
 # KreVelor development roadmap
 
-[Back to the product tour](README.md) · **Current release** v0.11.0-alpha · **Next milestone** v0.12.0-alpha
+[Back to the product tour](README.md) · **Current release** v0.12.0-alpha · **Next milestone** v0.13.0-alpha
 
 KreVelor should help a team answer three questions quickly. What needs attention today? Who owns it? What is blocking progress?
 
-Checked items are available in the alpha. Open items describe planned work. Versions after v0.11.0 are provisional. No release dates have been set.
+Checked items are available in the alpha. Open items describe planned work. Versions after v0.12.0 are provisional. No release dates have been set.
 
 ## Available today
 
@@ -14,6 +14,13 @@ Checked items are available in the alpha. Open items describe planned work. Vers
 - [x] **Scheduling** — Monthly calendar, dependency checks and recurring tasks with a defined end.
 - [x] **Interface** — English and Hungarian, light and dark themes, responsive layouts and shared Vue 3 components.
 - [x] **Latest visual update** — Revised wordmark and one loading animation for startup and account changes, with a static reduced-motion option.
+
+## Shipped · v0.12.0
+
+- [x] List personal sessions and close one or all other sessions.
+- [x] End other sessions on password changes and all previous sessions on an administrator reset.
+- [x] Require a password change within 30 minutes of a newly issued temporary password.
+- [x] Check session ownership, expiry and recovery using isolated test accounts.
 
 ## Shipped · v0.11.0
 
@@ -69,9 +76,9 @@ The slowest measured switch across list, board, calendar and timeline was 143 ms
 
 The checks use temporary data and cannot deploy the application.
 
-## Next milestone · v0.12.0
+## Next milestone · v0.13.0
 
-Start with active sessions. Each user should be able to review their signed-in devices and revoke a session. Verify the result in a second browser.
+KreVelor Design System 2.0 starts with comparable desktop and mobile concepts. Use the same fictional data to evaluate typography, color, spacing and component states before selecting a direction.
 
 ### Quality targets
 
@@ -90,9 +97,9 @@ The initial performance targets are a usable first screen in under 1.5 seconds, 
 - [ ] Verify installation and standalone launch on physical iOS and Android devices. Review tablet navigation.
 - [ ] Explore offline reading and local drafts. Show conflicts before syncing changes and clear cached workspace data on sign-out.
 
-### v0.12 · Accounts and recovery
+### Accounts and recovery · Follow-ups
 
-- [ ] Add two-factor authentication and let users review and revoke active sessions.
+- [ ] Explore two-factor authentication and self-service account recovery.
 - [ ] Automate encrypted backups and rehearse restoring the database and documents together.
 - [ ] Test larger teams and projects under load. Evaluate server-side filtering and pagination as task counts grow.
 
