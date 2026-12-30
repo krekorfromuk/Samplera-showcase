@@ -7,13 +7,15 @@
 
 KreVelor brings projects, tasks and deadlines into one workspace. Start with what needs attention today, then open a project to see who owns the next step.
 
-**Current release · v0.9.6-alpha** &nbsp; / &nbsp; **Next · v0.9.7-alpha** &nbsp; / &nbsp; [Full development roadmap](ROADMAP.md)
+**Current release · v0.9.7-alpha** &nbsp; / &nbsp; **Next · v0.9.8-alpha** &nbsp; / &nbsp; [Full development roadmap](ROADMAP.md)
 
-The latest update brings a bolder wordmark and a single animated K during startup. The next milestone will run the existing release checks automatically on GitHub.
+Every push to the main branch and every pull request targeting it now runs automated checks. The next priority is to measure large project workflows and make everyday actions easier to complete by keyboard and on phones. Visual refinements will follow the functional work.
 
 [Overview](#overview) · [Project workspace](#projects) · [Task planning](#tasks) · [Calendar](#calendar) · [Mobile](#mobile) · [Sign in](#sign-in) · [Roadmap](#roadmap)
 
 This view-only gallery uses fictional project records. The sign-in screen shows the public entry point. The authenticated views come from an isolated test database. Source code and live workspace data remain private.
+
+Screenshots show the v0.9.6-alpha interface. The latest release focuses on reliability and keeps the same layout.
 
 ## Overview
 
@@ -67,9 +69,9 @@ The still above shows the loading screen. In the app, the diagonal stroke moves 
 
 | Stage | What changes for the team |
 | --- | --- |
-| Available · v0.9.6-alpha | The project list, task table, Kanban cards and monthly calendar use the shared KreVelor UI components. |
-| Next · v0.9.7 | Automatic checks will flag broken builds, access rules and browser workflows before release. |
-| Planned · v0.9.8–0.9.9 | Improve keyboard and mobile use, measure responsiveness and rehearse upgrades and recovery. |
+| Available · v0.9.7-alpha | Build, permissions and browser checks run automatically. The column picker stays open when filtering active samples. |
+| Next · v0.9.8 | Measure switching between views with 500 tasks and test keyboard and narrow-screen workflows. |
+| Planned · v0.9.9 | Rehearse upgrades, rollback and recovery with attachments and permissions intact. |
 | Proposed · v0.10–0.12 | Search across projects, save views, manage notifications, install the app and improve account and backup controls. |
 | Stable · v1.0 | Release after access, recovery, performance and user acceptance checks pass. |
 

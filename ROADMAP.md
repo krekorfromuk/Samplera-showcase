@@ -1,6 +1,6 @@
 # KreVelor development roadmap
 
-[Back to the product tour](README.md) · **Current release** v0.9.6-alpha · **Next milestone** v0.9.7-alpha
+[Back to the product tour](README.md) · **Current release** v0.9.7-alpha · **Next milestone** v0.9.8-alpha
 
 KreVelor should help a team answer three questions quickly. What needs attention today? Who owns it? What is blocking progress?
 
@@ -15,19 +15,20 @@ Checked items are available in the alpha. Open items describe planned work. Vers
 - [x] **Interface** — English and Hungarian, light and dark themes, responsive layouts and shared Vue 3 components.
 - [x] **Latest visual update** — Revised wordmark and one loading animation for startup and account changes, with a static reduced-motion option.
 
-## Next milestone · v0.9.7
+## Shipped · v0.9.7
 
-Local checks already cover startup, permissions, scheduling and browser workflows. The next step is to run them consistently for each proposed change.
+- [x] Run read-only GitHub Actions checks on pushes and pull requests targeting the main branch.
+- [x] Verify the locked Node 24 build, TypeScript, unit tests and generated bundles.
+- [x] Run PHP 8.4 syntax, permission and scheduling tests with a temporary PostgreSQL cluster for integration checks.
+- [x] Check startup, retry, reduced motion, keyboard navigation and project creation at desktop and mobile widths.
+- [x] Confirm that a deliberately failing test is reported on an isolated branch.
+- [x] Prevent active sample filtering from replacing the table and closing the column picker.
 
-- [ ] Run GitHub Actions on pull requests and pushes to the main branch with read-only repository access.
-- [ ] Build from locked dependencies on Node 24. Check TypeScript, unit tests and generated files for unexpected differences.
-- [ ] Run PHP 8.4 syntax and permission checks and create a fresh PostgreSQL database for integration tests.
-- [ ] Check the logo in both themes, sign-in and project creation at desktop and mobile widths. Include slow startup, retry and reduced motion.
-- [ ] Verify that a deliberately broken change fails and that its correction passes. Keep deployment credentials and production data out of the workflow.
+The checks use temporary data and cannot deploy the application.
 
-**Completion test** — A reviewer can identify a failing check from the pull request and verify the fix before merging. Passing checks do not deploy the application.
+## Next milestone · v0.9.8
 
-## Before the next feature release
+The priority is to complete the core workflow reliably. Measure list, board and calendar transitions using the same 500 tasks. Separate network time from rendering. Create, assign, edit and reopen a task using only the keyboard, then repeat at 320 pixels wide. Record the device, dataset and results before deciding what to optimize.
 
 | Milestone | Work remaining | How to verify it |
 | --- | --- | --- |
@@ -72,3 +73,7 @@ These ideas have no assigned release. The team can evaluate them against the tim
 - **Collaboration** — Task discussions, guest access, live updates and a browsable project history.
 - **Reporting** — Weekly summaries and explanations for projects at risk, with optional suggestions that require human approval.
 - **Portability** — Calendar connections, import previews and project archives that can be restored.
+
+## Later visual work
+
+Once the main workflows are reliable, revisit the icon set, empty states, optional project covers, motion and consistency across dialogs and side panels. Fixes that remove access barriers or prevent lost work take priority throughout.
