@@ -1,10 +1,10 @@
 # KreVelor development roadmap
 
-[Back to the product tour](README.md) · **Current release** v0.12.0-alpha · **Next milestone** v0.13.0-alpha
+[Back to the product tour](README.md) · **Current release** v0.13.0-alpha · **Next milestone** v0.14.0-alpha
 
 KreVelor should help a team answer three questions quickly. What needs attention today? Who owns it? What is blocking progress?
 
-Checked items are available in the alpha. Open items describe planned work. Versions after v0.12.0 are provisional. No release dates have been set.
+Checked items are available in the alpha. Open items describe planned work. Versions after v0.13.0 are provisional. No release dates have been set.
 
 ## Available today
 
@@ -13,7 +13,13 @@ Checked items are available in the alpha. Open items describe planned work. Vers
 - [x] **Tasks** — Owners, deadlines, labels, checklists, Kanban, a timeline and conflict handling for concurrent edits.
 - [x] **Scheduling** — Monthly calendar, dependency checks and recurring tasks with a defined end.
 - [x] **Interface** — English and Hungarian, light and dark themes, responsive layouts and shared Vue 3 components.
-- [x] **Latest visual update** — Revised wordmark and one loading animation for startup and account changes, with a static reduced-motion option.
+- [x] **Brand and loading** — Revised wordmark and one loading animation for startup and account changes, with a static reduced-motion option.
+
+## Shipped · v0.13.0
+
+- [x] Apply shared typography, color and icon styles to the workspace and sign-in controls.
+- [x] Show progress for up to three accessible projects on Overview and link to them from the sidebar.
+- [x] Add mobile navigation and a task creation shortcut for users with permission to create tasks.
 
 ## Shipped · v0.12.0
 
@@ -76,9 +82,9 @@ The slowest measured switch across list, board, calendar and timeline was 143 ms
 
 The checks use temporary data and cannot deploy the application.
 
-## Next milestone · v0.13.0
+## Next milestone · v0.14.0
 
-KreVelor Design System 2.0 starts with comparable desktop and mobile concepts. Use the same fictional data to evaluate typography, color, spacing and component states before selecting a direction.
+Review mobile forms, empty states and keyboard navigation across the main project workflows.
 
 ### Quality targets
 
@@ -123,4 +129,4 @@ These ideas have no assigned release. The team can evaluate them against the tim
 
 ## Later visual work
 
-Once the main workflows are reliable, revisit the icon set, empty states, optional project covers, motion and consistency across dialogs and side panels. Fixes that remove access barriers or prevent lost work take priority throughout.
+Once the main workflows are reliable, review icon coverage, empty states and optional custom project covers, motion and consistency across dialogs and side panels. Fixes that remove access barriers or prevent lost work take priority throughout.

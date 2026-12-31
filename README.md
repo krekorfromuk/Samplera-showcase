@@ -7,11 +7,13 @@
 
 KreVelor brings projects, tasks and deadlines into one workspace. Start with what needs attention today, then open a project to see who owns the next step.
 
-**Current release · v0.12.0-alpha** &nbsp; / &nbsp; **Next · v0.13.0-alpha** &nbsp; / &nbsp; [Full development roadmap](ROADMAP.md)
+**Current release · v0.13.0-alpha** &nbsp; / &nbsp; **Next · v0.14.0-alpha** &nbsp; / &nbsp; [Full development roadmap](ROADMAP.md)
 
 Press **Ctrl+K** or **⌘K** in the app to find a task, add it to My Day and start a focus session. On supported devices you can install KreVelor from the account menu and open it in a standalone window.
 
 [My Day](#my-day) · [Overview](#overview) · [Project workspace](#projects) · [Task planning](#tasks) · [Calendar](#calendar) · [Account protection](#account-protection) · [Mobile](#mobile) · [Sign in](#sign-in) · [Roadmap](#roadmap)
+
+The v0.13 overview adds three project shortcuts with progress bars and deadlines, a blue welcome banner and bottom navigation on phones. Screenshots below show the earlier layout.
 
 This view-only gallery uses fictional project records. The sign-in screen shows the public entry point. The authenticated views come from an isolated test database. Source code and live workspace data remain private.
 
@@ -88,7 +90,8 @@ The still above shows the loading screen. In the app, the diagonal stroke moves 
 | Stage | What changes for the team |
 | --- | --- |
 | Available · v0.12.0-alpha | Review and revoke sessions, change passwords and recover access with administrator assistance. |
-| Next · v0.13.0 | Compare design directions for KreVelor Design System 2.0. |
+| Available · v0.13.0-alpha | Open featured projects, check deadlines and create a task from the mobile navigation bar. |
+| Next · v0.14.0 | Refine mobile forms, empty states and keyboard navigation. |
 | Proposed | Multi-factor authentication and automated production backups. |
 | Stable · v1.0 | Release after access, recovery, performance and user acceptance checks pass. |
 
