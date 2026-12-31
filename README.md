@@ -7,15 +7,15 @@
 
 KreVelor brings projects, tasks and deadlines into one workspace. Start with what needs attention today, then open a project to see who owns the next step.
 
-**Current release · v0.13.0-alpha** &nbsp; / &nbsp; **Next · v0.14.0-alpha** &nbsp; / &nbsp; [Full development roadmap](ROADMAP.md)
+**Current release · v0.14.0-alpha** &nbsp; / &nbsp; **Next · v0.15.0-alpha** &nbsp; / &nbsp; [Full development roadmap](ROADMAP.md)
 
 Press **Ctrl+K** or **⌘K** in the app to find a task, add it to My Day and start a focus session. On supported devices you can install KreVelor from the account menu and open it in a standalone window.
 
 [My Day](#my-day) · [Overview](#overview) · [Project workspace](#projects) · [Task planning](#tasks) · [Calendar](#calendar) · [Account protection](#account-protection) · [Mobile](#mobile) · [Sign in](#sign-in) · [Roadmap](#roadmap)
 
-The v0.13 overview adds three project shortcuts with progress bars and deadlines, a blue welcome banner and bottom navigation on phones. Screenshots below show the earlier layout.
+In v0.14 you can create a task from the floating mobile bar, clear a filter directly from an empty list and switch between task views with the arrow keys.
 
-This view-only gallery uses fictional project records. The sign-in screen shows the public entry point. The authenticated views come from an isolated test database. Source code and live workspace data remain private.
+This view-only gallery uses fictional project records. The sign-in screen and workspace views were captured in an isolated test environment. Source code and live workspace data remain private.
 
 ## My Day
 
@@ -25,7 +25,7 @@ Search for a label such as **Launch**, then choose the tasks you want to tackle 
 
 The creator and current assignee can discuss the task. An @mention sends a notification to the other participant. The bell also collects new assignments. Saved views and templates stay in the current browser profile. Drafts and focus notes last for the current tab session.
 
-This My Day screenshot shows v0.10.7-alpha. The remaining gallery shows v0.9.6-alpha.
+All nine screenshots show v0.14.0-alpha using fictional data.
 
 ## Overview
 
@@ -33,29 +33,29 @@ The dashboard separates open work, tasks due today and overdue items. In this ex
 
 Reorder or hide dashboard panels to bring project progress and recent activity closer to the top. The activity and weekly analysis panels can switch between recorded events and sample data.
 
-![Personal task counts and weekly deadlines](overview.png)
+![Project cards, personal task counts and daily agenda](overview.png)
 
 ## Projects
 
-Find **Pilot revision** (PM-42) in the table. Compare its progress and hours with the other projects or switch to cards.
+Compare **Atlas portal**, **Nova mobile** and **Orbit studio**. Switch from cards to the table for a denser view.
 
 Open a project to see its tasks as a list, a board or a calendar. A direct link returns a teammate to that project if they have access. New tasks created there inherit the project.
 
-![Project portfolio with filters, progress and planned hours](projects.png)
+![Project cards with status, deadlines and progress](projects.png)
 
 ## Tasks
 
-The Completed filter shows **Second milestone** for PM-42. Labels and checklist progress stay visible in the table. Switch to Kanban to organize work by status or Gantt to inspect timing.
+**Pilot review** carries the Launch label. With a view button focused, press Left or Right to switch views. Switch to Kanban to organize work by status or Gantt to inspect timing.
 
 Use the side panel to assign an owner, set a deadline and add checklist items. If two people edit the same revision, the second editor can review the latest values without losing their local changes.
 
-![Completed task with labels and a checklist](tasks.png)
+![Task list with project references, labels and due dates](tasks.png)
 
 ## Calendar
 
-See recurring milestones across the end of December and the start of January. Choose a day to inspect its tasks.
+Review deadlines across the end of December and the start of January. Choose a day to inspect its tasks.
 
-![Monthly calendar showing recurring milestones](calendar.png)
+![Monthly calendar with project deadlines](calendar.png)
 
 ## Account protection
 
@@ -71,17 +71,19 @@ An internet connection is required for workspace data. After an online visit, op
 
 The overview stacks panels on narrow screens. The dark theme keeps the same task counts and priorities visible.
 
-<p align="center"><img src="mobile.png" width="320" alt="Mobile overview in dark mode with personal task counts"></p>
+Tap **+** to create a task. Save and Cancel stay within reach while you scroll through the fields.
+
+<p align="center"><img src="mobile.png" width="320" alt="Dark mobile overview with a floating navigation bar"> &nbsp; <img src="sheet.png" width="320" alt="New task sheet with rounded corners and a fixed action bar"></p>
 
 ## Sign in
 
 Choose English or Hungarian before signing in. The animated background can be paused and respects reduced motion preferences.
 
-![KreVelor sign-in with a language switch and motion control](login.png)
+![KreVelor sign-in with a language switch](login.png)
 
 ### Startup
 
-<p align="center"><img src="loading.png" width="480" alt="White K and mint dot on a midnight blue background"></p>
+<p align="center"><img src="loading.png" width="480" alt="KreVelor loading mark"></p>
 
 The still above shows the loading screen. In the app, the diagonal stroke moves toward the mint dot. With reduced motion enabled, the mark stays still. A failed connection brings up a retry button.
 
@@ -91,7 +93,8 @@ The still above shows the loading screen. In the app, the diagonal stroke moves 
 | --- | --- |
 | Available · v0.12.0-alpha | Review and revoke sessions, change passwords and recover access with administrator assistance. |
 | Available · v0.13.0-alpha | Open featured projects, check deadlines and create a task from the mobile navigation bar. |
-| Next · v0.14.0 | Refine mobile forms, empty states and keyboard navigation. |
+| Available · v0.14.0-alpha | Create tasks on mobile, clear empty searches and navigate views with the keyboard. |
+| Next · v0.15.0 | Refine motion and feedback while respecting reduced motion preferences. |
 | Proposed | Multi-factor authentication and automated production backups. |
 | Stable · v1.0 | Release after access, recovery, performance and user acceptance checks pass. |
 

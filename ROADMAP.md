@@ -1,10 +1,10 @@
 # KreVelor development roadmap
 
-[Back to the product tour](README.md) · **Current release** v0.13.0-alpha · **Next milestone** v0.14.0-alpha
+[Back to the product tour](README.md) · **Current release** v0.14.0-alpha · **Next milestone** v0.15.0-alpha
 
 KreVelor should help a team answer three questions quickly. What needs attention today? Who owns it? What is blocking progress?
 
-Checked items are available in the alpha. Open items describe planned work. Versions after v0.13.0 are provisional. No release dates have been set.
+Checked items are available in the alpha. Open items describe planned work. Versions after v0.14.0 are provisional. No release dates have been set.
 
 ## Available today
 
@@ -14,6 +14,12 @@ Checked items are available in the alpha. Open items describe planned work. Vers
 - [x] **Scheduling** — Monthly calendar, dependency checks and recurring tasks with a defined end.
 - [x] **Interface** — English and Hungarian, light and dark themes, responsive layouts and shared Vue 3 components.
 - [x] **Brand and loading** — Revised wordmark and one loading animation for startup and account changes, with a static reduced-motion option.
+
+## Shipped · v0.14.0
+
+- [x] Add floating mobile navigation and a rounded task sheet with visible save controls.
+- [x] Offer task creation or filter reset from empty task lists.
+- [x] Support Left, Right, Home and End on task view buttons.
 
 ## Shipped · v0.13.0
 
@@ -82,9 +88,9 @@ The slowest measured switch across list, board, calendar and timeline was 143 ms
 
 The checks use temporary data and cannot deploy the application.
 
-## Next milestone · v0.14.0
+## Next milestone · v0.15.0
 
-Review mobile forms, empty states and keyboard navigation across the main project workflows.
+Refine transitions and feedback for common actions. Check each interaction with reduced motion enabled.
 
 ### Quality targets
 
